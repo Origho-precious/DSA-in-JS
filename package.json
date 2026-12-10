@@ -9,6 +9,14 @@
 	"author": "Brad Traversy",
 	"license": "MIT",
 	"devDependencies": {
-		"jest": "^29.6.1"
+		"jest": "^30.5.2"
+	},
+	"resolutions": {
+		"glob": "^14.0.6",
+		"minimatch": "^11.0.8"
+	},
+	"overrides": {
+		"glob": "^14.0.6",
+		"minimatch": "^11.0.8"
 	}
 }
